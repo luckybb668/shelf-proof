@@ -1,0 +1,19 @@
+{
+  "name": "shelf-proof",
+  "version": "1.0.0",
+  "main": "shelf.mjs",
+  "scripts": {
+    "test": "node --test shelf.test.mjs",
+    "build": "node pack.mjs",
+    "verify": "node verify.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "description": "",
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4"
+  }
+}
